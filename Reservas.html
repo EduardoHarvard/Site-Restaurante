@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Sabor Tradicional - Reservas</title>
+    <meta name="description" content="Faça sua reserva online">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    
+    <div class="Logo-container">
+        <a href="index.html" class="Logo">
+            <img src="imagens/Logo.png" alt="Logo do Restaurante Sabor Tradicional" width="300" height="300">
+        </a>
+    </div>
+    
+    
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    
+    <div class="overlay"></div>
+
+   
+    <header>
+        <nav class="Navbar">
+            <a href="index.html">Home</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="reservas.html">Reservas</a>
+        </nav>
+    </header>
+
+    
+    <main>
+        <h2>Faça sua Reserva</h2>
+        <p>Reserve sua mesa e garanta um momento especial!</p>
+        
+        <form class="reserva-form">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required placeholder="seu@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required placeholder="(66) 99999-9999">
+            </div>
+
+           
+            <button type="submit" class="btn-reserva">Confirmar Reserva</button>
+        </form>
+
+        
+     
+    
+    <footer>
+        <p>&copy; 2025 Restaurante Sabor Tradicional. Todos os direitos reservados.</p>
+    </footer> 
+    
+</body>
+</html>

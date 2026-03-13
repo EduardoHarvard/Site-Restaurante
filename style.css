@@ -1,0 +1,437 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fdfdfd;
+    color: #333;
+  }
+  
+  header {
+    background: #b22222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  main {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+  }
+  
+  .botao {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #b22222;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+  }
+  
+  .botao:hover {
+    background-color: #800000;
+  
+ }
+  
+  
+
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+:root {
+  --cor-principal: #d4502b;
+  --cor-escura: #8b2500;
+  --cor-destaque: #fbff00;
+  --texto-escuro: #022385;
+  --texto-claro: #e7dada;
+  --fundo-claro: #605f5d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--texto-escuro);
+  background-color: var(--fundo-claro);
+}
+
+
+.Logo-container {
+  background: linear-gradient(to right, var(--cor-principal), var(--cor-escura));
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.Logo {
+  display: inline-block;
+}
+
+.Logo img {
+  max-width: 100%;
+  height: auto;
+  width: 300px;
+  
+  filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+}
+
+
+.Logo:hover img {
+  transform: scale(1.05);
+}
+
+
+#menu-toggle {
+  display: none; 
+}
+
+.menu-icon {
+  display: none; 
+  flex-direction: column;
+  cursor: pointer;
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1001;
+  background-color: var(--cor-principal);
+  padding: 0.7rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-icon span {
+  width: 25px;
+  height: 3px;
+  background-color: var(--texto-claro);
+  margin: 3px 0;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+
+#menu-toggle:checked + .menu-icon span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+#menu-toggle:checked + .menu-icon span:nth-child(2) {
+  opacity: 0;
+}
+
+#menu-toggle:checked + .menu-icon span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 998;
+}
+
+#menu-toggle:checked ~ .overlay {
+  display: block;
+}
+
+
+header {
+  background: linear-gradient(to right, var(--cor-escura), var(--cor-principal));
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.Navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  flex-wrap: wrap;
+}
+
+.Navbar a {
+  color: var(--texto-claro);
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+.Navbar a:hover {
+  background-color: var(--cor-destaque);
+  color: var(--texto-escuro);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+  color: var(--cor-principal);
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+
+main h2::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 3px;
+  background-color: var(--cor-destaque);
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+main p {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #555;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+main img {
+  display: block;
+  margin: 2rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+
+main img:hover {
+  transform: scale(1.05);
+}
+
+
+footer {
+  background: linear-gradient(to right, var(--cor-escura), var(--cor-principal));
+  color: var(--texto-claro);
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+footer p {
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+
+@media screen and (max-width: 768px) {
+  
+  
+  .Logo img {
+      width: 220px;
+  }
+
+  
+  .menu-icon {
+      display: flex;
+  }
+
+  
+  .Navbar {
+      position: fixed;
+      top: 0;
+      right: -100%; 
+      height: 100vh;
+      width: 70%;
+      max-width: 300px;
+      background: linear-gradient(to bottom, var(--cor-escura), var(--cor-principal));
+      flex-direction: column;
+      justify-content: center;
+      padding: 2rem;
+      gap: 1.5rem;
+      transition: right 0.4s ease; 
+      box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+  }
+
+  
+  #menu-toggle:checked ~ header .Navbar {
+      right: 0;
+  }
+
+  .Navbar a {
+      width: 100%;
+      text-align: center;
+      font-size: 1.1rem;
+      padding: 1rem;
+  }
+
+  
+  main {
+      padding: 1.5rem;
+      margin: 1.5rem 1rem;
+  }
+
+  main h2 {
+      font-size: 2rem;
+  }
+
+  main p {
+      font-size: 1.1rem;
+  }
+}
+
+
+ 
+@media screen and (max-width: 480px) {
+  
+  .Logo-container {
+      padding: 1.5rem 0.5rem;
+  }
+
+  .Logo img {
+      width: 180px;
+  }
+
+  .menu-icon {
+      padding: 0.6rem;
+  }
+
+  .menu-icon span {
+      width: 22px;
+  }
+
+  .Navbar {
+      width: 80%;
+      gap: 1rem;
+  }
+
+  .Navbar a {
+      font-size: 1rem;
+      padding: 0.9rem;
+  }
+
+  main {
+      padding: 1.5rem 1rem;
+      margin: 1rem 0.5rem;
+  }
+
+  main h2 {
+      font-size: 1.8rem;
+  }
+
+  main h2::after {
+      width: 80px;
+  }
+
+  main p {
+      font-size: 1rem;
+  }
+
+  footer {
+      padding: 1.5rem 1rem;
+  }
+
+  footer p {
+      font-size: 0.9rem;
+  }
+}
+
+
+@media screen and (max-width: 360px) {
+  
+  .Logo img {
+      width: 150px;
+  }
+
+  .Navbar {
+      width: 85%;
+  }
+
+  main h2 {
+      font-size: 1.6rem;
+  }
+
+  main h2::after {
+      width: 60px;
+  }
+}
+
+
+::selection {
+  background-color: var(--cor-destaque);
+  color: var(--texto-escuro);
+}
+
+
+a:focus, 
+.menu-icon:focus {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+
+
+  
+
+
+
+
+ 
+
+  
+
+
+
+
+
+
+
